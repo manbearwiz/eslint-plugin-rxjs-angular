@@ -50,7 +50,7 @@
     "happy-dom": "^21.0.4",
     "lefthook": "^1.7.16",
     "semantic-release": "^25.0.3",
-    "typescript": "~5.9.3",
+    "typescript": "~7.1.2",
     "vitest": "^4.0.18",
     "vitest-tiny-reporter": "^2.0.0"
   },
